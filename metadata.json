@@ -1,0 +1,6 @@
+{
+  "name": "YouBike 即時空車查詢",
+  "description": "全臺 YouBike 2.0 與 2.0E 電輔車即時空車、可還空位與地圖定位查詢應用。",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
